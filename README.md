@@ -60,4 +60,4 @@ Run DB migrations	php artisan migrate
 
     Tailwind CSS — utility-first styling
 
-    Heroicons — modern SVG icon set
+    Heroicons — modern SVG icon set- La til en lenke til profilen min.
